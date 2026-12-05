@@ -1,0 +1,20 @@
+{
+  "name": "jfx_bridge",
+  "package": "jfx-bridge",
+  "version": "1.0.0",
+  "title": "مكتبة jfx_bridge — مكتبة jfx_bridge للغة APL للغة APL",
+  "description": "مكتبة jfx_bridge للغة APL. كلمات عربية للغة APL تلف حزمة jfx_bridge.",
+  "entry": "jfx_bridge_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jfx-bridge"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jfx_bridge"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jfx_bridge"
+}
